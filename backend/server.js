@@ -20,6 +20,7 @@ app.use('/api/services', require('./routes/serviceRoutes'));
 app.use('/api/staff', require('./routes/staffRoutes'));
 app.use('/api/appointments', require('./routes/appointmentRoutes'));
 app.use('/api/upload', require('./routes/uploadRoutes'));
+app.use('/api/messages', require('./routes/messageRoutes'));
 
 app.get('/', (req, res) => {
   res.send('Beauty Saloon API is running...');
